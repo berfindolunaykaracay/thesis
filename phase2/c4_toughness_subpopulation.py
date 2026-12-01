@@ -21,12 +21,12 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-DATASET = "../Dataset_LatestVersion.xlsx"
+DATASET = "../Dataset_LatestVersion_cleaned_v07.xlsx"
 OUT = "output"
 
 COL_MATRIX_E = "Polymer matrix elastic modulus (GPa)"
 COL_MATRIX_S = "Polymer matrix Strength (MPa)"
-COL_MATRIX_EPS = "Polymer matrix strain to failure"
+COL_MATRIX_EPS = "Polymer matrix strain to failure (%)"
 COL_DE = "Elastic Modulus improvement (%)"
 COL_DSIG = "Strength improvement (%)"
 COL_DEPS = "Strain to failure improvement%"
@@ -40,11 +40,11 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     df = pd.read_excel(DATASET)
 
-    # C4 = rigid polymers, matrix modulus > 1 GPa
-    c4 = df[df[COL_MATRIX_E] > 1.0].copy()
-    # require numerical strength and strain improvement
-    c4 = c4[c4[COL_DSIG].apply(lambda v: pd.notna(pd.to_numeric(v, errors="coerce")))
-            & c4[COL_DEPS].apply(lambda v: pd.notna(pd.to_numeric(v, errors="coerce")))]
+    # C4 = rigid regime as defined in the manuscript (neat E >= 1.0 GPa)
+    # within the integrated subset (dE, dsigma and deps all numerical)
+    c4 = df[df[COL_MATRIX_E] >= 1.0].copy()
+    num_ok = lambda col: c4[col].apply(lambda v: pd.notna(pd.to_numeric(v, errors="coerce")))
+    c4 = c4[num_ok(COL_DE) & num_ok(COL_DSIG) & num_ok(COL_DEPS)]
     c4[COL_DSIG] = pd.to_numeric(c4[COL_DSIG], errors="coerce")
     c4[COL_DEPS] = pd.to_numeric(c4[COL_DEPS], errors="coerce")
     c4[COL_DE] = pd.to_numeric(c4[COL_DE], errors="coerce")
@@ -59,7 +59,7 @@ def main():
 
     w("=" * 95)
     w("C4 TOUGHNESS-PRESERVING SUBPOPULATION ANALYSIS (advisor request, 2026-06-02)")
-    w("Dataset: Dataset_LatestVersion.xlsx (post PMA unit correction)")
+    w("Dataset: Dataset_LatestVersion_cleaned_v07.xlsx (advisor correction list, v0.7)")
     w("=" * 95)
 
     n_c4 = len(c4)

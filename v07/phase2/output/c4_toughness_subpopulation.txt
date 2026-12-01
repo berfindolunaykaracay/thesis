@@ -4,48 +4,41 @@ Dataset: Dataset_LatestVersion_cleaned_v07.xlsx (advisor correction list, v0.7)
 ===============================================================================================
 
 1. C4 subpopulation counts
-   C4 samples with numerical strength and strain data : 243
-   Positive strength improvement (Δσ > 0)             : 151  (62.1%)
-   Positive strain improvement (Δε > 0)               : 23  (9.5%)
-   Positive Δσ AND positive Δε                        : 17  (7.0%)
-   Positive ΔE AND Δσ AND Δε                          : 16  (6.6%)
+   C4 samples with numerical strength and strain data : 174
+   Positive strength improvement (Δσ > 0)             : 107  (61.5%)
+   Positive strain improvement (Δε > 0)               : 20  (11.5%)
+   Positive Δσ AND positive Δε                        : 17  (9.8%)
+   Positive ΔE AND Δσ AND Δε                          : 14  (8.0%)
 
 2. Group-mean comparison
    metric                       positive      remaining
-   ΔE  mean                       19.68%         30.70%
-   Δσ  mean                       39.80%          1.64%
-   Δε  mean                       33.48%        -43.59%
-   ΔE  median                     14.74%         20.60%
-   Δσ  median                     10.78%          3.77%
-   Δε  median                     28.58%        -40.19%
-   toughness-proxy mean           98.78%        -43.07%
-   toughness-proxy med            45.99%        -41.54%
+   ΔE  mean                       14.66%         31.09%
+   Δσ  mean                       40.35%          1.61%
+   Δε  mean                       36.23%        -44.02%
+   ΔE  median                     11.71%         18.83%
+   Δσ  median                     10.87%          2.80%
+   Δε  median                     28.74%        -39.96%
+   toughness-proxy mean          103.16%        -43.67%
+   toughness-proxy med            45.99%        -39.90%
 
 3. Polymer-family enrichment (positive subgroup vs remaining)
    family                         total  positive  remaining    pos%
-   Epoxy                             73        11         62   15.1%
+   Epoxy                             67        11         56   16.4%
    UP                                 4         4          0  100.0%
    PLLA                               8         1          7   12.5%
-   PLA                                5         1          4   20.0%
-   PA6                               59         0         59    0.0%
-   DGEBA                             37         0         37    0.0%
+   PLA                                6         1          5   16.7%
+   PA6                               41         0         41    0.0%
    PP                                13         0         13    0.0%
+   DGEBA                             12         0         12    0.0%
    PP/PLA                            10         0         10    0.0%
-   rPET                               6         0          6    0.0%
-   Bis-GMA/TTEGDMA                    5         0          5    0.0%
    EPON 828                           4         0          4    0.0%
-   PS                                 4         0          4    0.0%
-   NBR/PU                             3         0          3    0.0%
    PHBV                               3         0          3    0.0%
    Vinyl Ester                        3         0          3    0.0%
-   PA6/PP                             2         0          2    0.0%
-   PVC                                2         0          2    0.0%
-   PE                                 1         0          1    0.0%
-   PLA/PP                             1         0          1    0.0%
+   rPET                               3         0          3    0.0%
 
 4. Modification effect
-   Positive subgroup: modified=16, unmodified=1
-   Remaining C4: modified=198, unmodified=28
+   Positive subgroup: modified=17
+   Remaining C4: modified=131, unmodified=26
 
 5. Dispersion-state distribution (positive subgroup)
    intercalated                                            9
@@ -54,12 +47,12 @@ Dataset: Dataset_LatestVersion_cleaned_v07.xlsx (advisor correction list, v0.7)
 6. Baseline matrix properties (median)
    property                        positive    remaining
    matrix modulus (GPa)                3.45         2.75
-   matrix strength (MPa)             126.59        65.00
-   matrix strain                      16.49         6.85
+   matrix strength (MPa)             126.59        64.20
+   matrix strain                      16.49        10.39
 
 7. Filler loading — overall C4 vs PP-specific (advisor 'Additional Interpretation' §2)
    overall C4 positive   mean=2.88 median=3.00 (n=17)
-   overall C4 remaining  mean=3.96 median=3.05 (n=226)
+   overall C4 remaining  mean=3.82 median=3.00 (n=157)
    PP positive    median=nan wt%  (n=0)
    PP remaining   median=5.00 wt%  (n=13)
 
@@ -71,6 +64,6 @@ Dataset: Dataset_LatestVersion_cleaned_v07.xlsx (advisor correction list, v0.7)
      remaining dispersion: {}
    PLA:
      positive  ( 1) matrix-E median = 4.80 GPa
-     remaining ( 4) matrix-E median = 1.17 GPa
+     remaining ( 5) matrix-E median = 4.20 GPa
      positive  dispersion: {'intercalated': np.int64(1)}
-     remaining dispersion: {'exfoliated': np.int64(3), 'intercalated': np.int64(1)}
+     remaining dispersion: {'intercalated': np.int64(5)}

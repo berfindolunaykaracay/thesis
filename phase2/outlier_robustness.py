@@ -14,7 +14,7 @@ import os
 import numpy as np
 import pandas as pd
 
-DATASET = "../Dataset_LatestVersion.xlsx"
+DATASET = "../Dataset_LatestVersion_cleaned_v07.xlsx"
 OUT = "output"
 
 PROPS = [

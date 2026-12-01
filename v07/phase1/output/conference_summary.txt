@@ -2,9 +2,9 @@
 
 Elastic Modulus-Based Clustering Results
 
-Total samples: 752
-Modified samples: 664
-Unmodified samples: 88
+Total samples: 682
+Modified samples: 602
+Unmodified samples: 80
 
 
 C1 - Soft elastomeric regime:
@@ -21,12 +21,12 @@ C2 - Semi-soft thermoplastic regime:
 
 C3 - Intermediate regime:
   Range: 0.5-1.0 GPa
-  Modified: 63 samples, avg improvement: 55.4%
+  Modified: 51 samples, avg improvement: 50.3%
   Unmodified: 6 samples, avg improvement: 40.4%
   Knowledge hub: Epoxy
 
 C4 - Rigid polymer regime:
   Range: 1.0-inf GPa
-  Modified: 548 samples, avg improvement: 34.5%
-  Unmodified: 70 samples, avg improvement: 46.8%
+  Modified: 498 samples, avg improvement: 34.6%
+  Unmodified: 62 samples, avg improvement: 47.3%
   Knowledge hub: PA6

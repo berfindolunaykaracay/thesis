@@ -1,0 +1,144 @@
+=== DATASET ===
+full cleaned records: 704; sources: 121
+publication years (full): 1995-2024; sources w/o year: 0
+publication years (integrated subset): 2001-2024; w/o year: 0
+years <2001 in full: [1995, 1996, 1998, 1998]
+integrated subset: 207 (29.4%), sources: 43
+excluded: 238 records; by category:
+   A1 not MMT: 78 (in 3-prop subset: 47)
+   B1 source not verifiable: 64 (in 3-prop subset: 61)
+   A4 duplicate: 43 (in 3-prop subset: 34)
+   B3 reference not neat matrix: 26 (in 3-prop subset: 14)
+   B2 co-filler confounded: 12 (in 3-prop subset: 12)
+   B4 implausible values: 9 (in 3-prop subset: 6)
+   A4 duplicate (conflicting): 6 (in 3-prop subset: 6)
+
+=== REGIMES (Table 3) ===
+C1: n=13 sources=2 matrices=['Epoxy', 'PMA']
+C2: n=8 sources=3 matrices=['PCL', 'PLA/PBAT', 'Plasticized starch']
+C3: n=12 sources=2 matrices=['PA66', 'PLA/PBAT']
+C4: n=174 sources=38 matrices=['DGEBA', 'EPON 828', 'Epoxy', 'PA6', 'PHBV', 'PLA', 'PLLA', 'PP', 'PP/PLA', 'UP', 'Vinyl Ester', 'rPET']
+
+=== Table 4: regime means / positive fractions ===
+C1: mean dE=+987.1 dS=+1399.4 dEps=+77.1 | median dE=+150.0 dS=+533.3 dEps=+46.5 | pos dE=77% dS=100% dEps=54% neg dEps=46% all3>0=4
+C2: mean dE=+63.4 dS=+10.9 dEps=-37.3 | median dE=+63.3 dS=+5.0 dEps=-38.1 | pos dE=88% dS=50% dEps=25% neg dEps=75% all3>0=0
+C3: mean dE=+36.5 dS=+8.9 dEps=-45.2 | median dE=+35.0 dS=+12.7 dEps=-40.9 | pos dE=100% dS=83% dEps=0% neg dEps=100% all3>0=0
+C4: mean dE=+29.5 dS=+5.4 dEps=-36.2 | median dE=+16.9 dS=+4.4 dEps=-30.5 | pos dE=93% dS=61% dEps=11% neg dEps=86% all3>0=14
+
+=== Table 5: WD/n = mean |response| (modified vs unmodified) ===
+C1 dE   modified   1080.0 (n=12)   unmodified      2.1 (n=1)
+C1 dS   modified   1513.3 (n=12)   unmodified     32.1 (n=1)
+C1 dEps modified    158.6 (n=12)   unmodified     46.5 (n=1)
+C2 dE   modified     51.2 (n=5)   unmodified     98.1 (n=3)
+C2 dS   modified     25.5 (n=5)   unmodified     61.4 (n=3)
+C2 dEps modified     40.6 (n=5)   unmodified     42.2 (n=3)
+C3 dE   modified     36.5 (n=12)   unmodified      nan (n=0)
+C3 dS   modified     15.9 (n=12)   unmodified      nan (n=0)
+C3 dEps modified     45.2 (n=12)   unmodified      nan (n=0)
+C4 dE   modified     34.0 (n=148)   unmodified     12.7 (n=26)
+C4 dS   modified     20.0 (n=148)   unmodified     18.2 (n=26)
+C4 dEps modified     43.2 (n=148)   unmodified     45.3 (n=26)
+
+--- C4 co-improvement [primary] ---
+C4 n=174  sources=38
+dS>0: 107 (61.5%)  dEps>0: 20 (11.5%)  both: 17 (9.8%)  sources=7
+all three >0 within subgroup: 14
+  overall C4  mean dE=+29.5 dS=+5.4 dEps=-36.2 | median dE=+16.9 dS=+4.4 dEps=-30.5
+  subgroup    mean dE=+14.7 dS=+40.3 dEps=+36.2 | median dE=+11.7 dS=+10.9 dEps=+28.7
+  remaining   mean dE=+31.1 dS=+1.6 dEps=-44.0 | median dE=+18.8 dS=+2.8 dEps=-40.0
+
+=== Table 7: matrix labels in subgroup ===
+  Epoxy: 11 of 67 (16.4%)  sources=4
+  UP: 4 of 4 (100.0%)  sources=1
+  PLLA: 1 of 8 (12.5%)  sources=1
+  PLA: 1 of 6 (16.7%)  sources=1
+  C4 labels with zero subgroup records and n>=10: {'PA6': 41, 'PP': 13, 'DGEBA': 12, 'PP/PLA': 10}
+
+=== Table 8: dispersion in subgroup (and background C4) ===
+  intercalated: 9  (C4 total 68, 13% of that label)
+  exfoliated: 8  (C4 total 39, 21% of that label)
+
+=== Table 9: subgroup vs remaining ===
+  subgroup: median E0=3.45 GPa  median sigma0=126.6 MPa  median eps0=16.49 % (n=17 with verified/converted unit; 0 excluded as norm/unverified)
+  remaining: median E0=2.75 GPa  median sigma0=64.2 MPa  median eps0=10.39 % (n=153 with verified/converted unit; 4 excluded as norm/unverified)
+
+=== Table 10: loading ===
+  subgroup: mean 2.88 wt% median 3.0 wt% (n=17)
+  remaining: mean 3.82 wt% median 3.0 wt% (n=157)
+
+=== PP within C4 ===
+PP C4 n=13 sources=2; subgroup 0 (sources 0), remaining 13 (sources 2)
+  PP subgroup: mean dE=+nan dS=+nan dEps=+nan; mean E0=nan sigma0=nan; median load=nan; mod={}; disp={}
+     sources: {}
+  PP remaining: mean dE=+22.1 dS=+14.4 dEps=-36.9; mean E0=1.16 sigma0=29.9; median load=5.0; mod={'modified': 9, 'unmodified': 4}; disp={'intercalated': 8, 'intercalated/exfoliated': 3, 'exfoliated': 2}
+     sources: {'S030': '149-152 (n=4)', 'S121': '743-751 (n=9)'}
+
+=== Test type / experimental status of subgroup ===
+  subgroup test: {'Compression Test': 9, 'Tensile Test': 7, 'Flexural Test': 1}
+  subgroup exp/sim: {'Experimental': 15, 'Simulated': 2}
+  simulated rows in subgroup: [828, 831]
+  DMA-type rows in subgroup: []
+  C4 test: {'Tensile Test': 144, 'Compression Test': 15, 'Flexural Test (Three Point Bending)': 13, 'Tensile/SENB': 1, 'Flexural Test': 1}
+
+=== CONTROL: experimental tensile only ===
+control subset n=170 {'C1': 13, 'C2': 8, 'C3': 12, 'C4': 137}
+  C3: mean dE=+36.5 dS=+8.9 dEps=-45.2
+  C4: mean dE=+32.5 dS=+3.1 dEps=-44.4
+
+--- C4 co-improvement [experimental tensile only] ---
+C4 n=137  sources=30
+dS>0: 81 (59.1%)  dEps>0: 8 (5.8%)  both: 5 (3.6%)  sources=2
+all three >0 within subgroup: 2
+  overall C4  mean dE=+32.5 dS=+3.1 dEps=-44.4 | median dE=+20.1 dS=+5.0 dEps=-41.0
+  subgroup    mean dE=-5.3 dS=+35.1 dEps=+39.3 | median dE=-4.2 dS=+33.3 dEps=+43.3
+  remaining   mean dE=+33.9 dS=+1.9 dEps=-47.5 | median dE=+21.1 dS=+4.4 dEps=-42.3
+  PP control: n=13, subgroup 0
+
+=== SENSITIVITY: re-including Zare clay/CaCO3/PP rows 5-16 ===
+
+--- C4 co-improvement [with CaCO3 ternary rows] ---
+C4 n=186  sources=39
+dS>0: 119 (64.0%)  dEps>0: 28 (15.1%)  both: 25 (13.4%)  sources=8
+all three >0 within subgroup: 22
+  overall C4  mean dE=+29.0 dS=+5.6 dEps=-33.6 | median dE=+17.6 dS=+5.4 dEps=-26.2
+  subgroup    mean dE=+16.3 dS=+30.2 dEps=+26.3 | median dE=+14.7 dS=+10.0 dEps=+13.9
+  remaining   mean dE=+30.9 dS=+1.8 dEps=-42.9 | median dE=+18.9 dS=+3.8 dEps=-35.0
+  PP: n=25 subgroup=8
+
+=== BETWEENNESS on the implemented graph ===
+C1: components=2 matrices=2 betweenness == k(k-1)/((N-1)(N-2)) for every hub: True; top: Epoxy 0.231, PMA 0.165
+C2: components=3 matrices=3 betweenness == k(k-1)/((N-1)(N-2)) for every hub: True; top: PLA/PBAT 0.133, Plasticized starch 0.067, PCL 0.000
+C3: components=2 matrices=2 betweenness == k(k-1)/((N-1)(N-2)) for every hub: True; top: PA66 0.462, PLA/PBAT 0.038
+C4: components=12 matrices=12 betweenness == k(k-1)/((N-1)(N-2)) for every hub: True; top: Epoxy 0.130, PA6 0.048, PP 0.005
+
+=== Table 4 (same quantities for every regime): positive fraction and median ===
+C1: n=13 dE pos 77% median +150.0 | dS pos 100% median +533.3 | dEps pos 54% median +46.5
+C2: n=8 dE pos 88% median +63.3 | dS pos 50% median +5.0 | dEps pos 25% median -38.1
+C3: n=12 dE pos 100% median +35.0 | dS pos 83% median +12.7 | dEps pos 0% median -40.9
+C4: n=174 dE pos 93% median +16.9 | dS pos 61% median +4.4 | dEps pos 11% median -30.5
+
+=== Table 8 (expanded): all C4 dispersion labels ===
+  intercalated: C4 68, subgroup 9 (13.2%)
+  exfoliated: C4 39, subgroup 8 (20.5%)
+  intercalated/exfoliated: C4 37, subgroup 0 (0.0%)
+  microcomposite: C4 12, subgroup 0 (0.0%)
+  agglomerated: C4 9, subgroup 0 (0.0%)
+  disordered intercalated/exfoliated: C4 4, subgroup 0 (0.0%)
+  intercalated/partially exfoliated: C4 3, subgroup 0 (0.0%)
+  Partially exfoliated/disordered intercalated: C4 1, subgroup 0 (0.0%)
+  intercalated/agglomerated: C4 1, subgroup 0 (0.0%)
+
+=== Sensitivity: leave out the two Jumahat compression studies (S080, S081) ===
+  C4 without S080/S081: n=159 (removed 15); subgroup 8 (5.0%), sources 5
+
+=== Sensitivity: source dependence in C4 ===
+  source-averaged means (equal weight, 38 articles): dE=+30.0 dS=+8.9 dEps=-31.5; articles with negative mean dEps: 84%
+  largest single source: S096 with 10 records
+  cluster bootstrap over articles (10,000 resamples, seed 0), 95% percentile intervals: dE [17.9, 46.8], dS [-1.7, 13.5], dEps [-46.7, -25.1], co-improvement % [2.4, 19.1]
+
+=== Figure 7 'Other' group in C4 (labels outside the six largest) ===
+  PLA (6), UP (4), EPON 828 (4), PHBV (3), Vinyl Ester (3), rPET (3); total 23
+
+=== Exclusion counts for the Methods sentence ===
+  extracted 942, excluded 238, kept 704 from 121 sources
+  A1 not MMT: 78, B1 source not verifiable: 64, A4 duplicate: 49, B3 reference not neat matrix: 26, B2 co-filler confounded: 12, B4 implausible values: 9

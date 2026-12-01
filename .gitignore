@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+
+# Unpublished thesis / manuscript text and presentation (kept local only)
+thesis_final/
+defense_presentation/
+data_cleaning/manuscript_tools/
+data_cleaning/make_change_list.js
+manuscript_figures/*.md
+manuscript_figures/v06_backup/
+phase1/output/speaker_notes*.md
+
+# Local backups and generated libraries
+backups/
+phase1/lib/

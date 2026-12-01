@@ -66,18 +66,18 @@ ALL Polymers by Centrality Metrics:
 --------------------------------------------------------------------------------
 Polymer                        Degree Cent.    Weighted Deg.   Between. Cent. 
 --------------------------------------------------------------------------------
-Epoxy                          0.3467          2175.09         0.1171         
-PA6                            0.0933          622.00          0.0076         
-PA66                           0.1200          346.47          0.0130         
-DGEBA                          0.1600          321.11          0.0238         
-Dimethacrylate Copolymer       0.0533          248.15          0.0022         
-PP/EPDM                        0.1067          93.31           0.0101         
-PLA/PBAT                       0.0400          91.72           0.0011         
+Epoxy                          0.2222          1248.10         0.0466         
+PA6                            0.1111          622.00          0.0108         
+PA66                           0.1429          346.47          0.0184         
+DGEBA                          0.1905          321.11          0.0338         
+Dimethacrylate Copolymer       0.0635          248.15          0.0031         
+PP/EPDM                        0.1270          93.31           0.0143         
+PLA/PBAT                       0.0476          91.72           0.0015         
 
 Cluster C3 Summary:
 - Total polymer types: 7
-- Highest weighted degree: Epoxy (2175.09)
-- Average weighted degree: 556.84
+- Highest weighted degree: Epoxy (1248.10)
+- Average weighted degree: 424.41
 
 Interpretation for C3:
 - More consistent but lower improvement values
@@ -92,53 +92,48 @@ ALL Polymers by Centrality Metrics:
 --------------------------------------------------------------------------------
 Polymer                        Degree Cent.    Weighted Deg.   Between. Cent. 
 --------------------------------------------------------------------------------
-PA6                            0.2595          8105.75         0.0674         
-Epoxy                          0.2382          4898.11         0.0568         
-PA12                           0.0577          1767.86         0.0033         
-PVA                            0.0121          1466.67         0.0001         
-DGEBA                          0.0880          1156.04         0.0078         
-PP                             0.0607          1153.42         0.0036         
-PVP                            0.0046          612.82          0.0000         
-PMMA                           0.0212          487.35          0.0004         
-PA                             0.0106          384.20          0.0001         
-PP/PC                          0.0106          268.07          0.0001         
-PLA                            0.0197          253.13          0.0004         
-BIOPA11                        0.0061          229.03          0.0000         
-PLLA                           0.0121          198.05          0.0001         
-PBT                            0.0061          196.10          0.0000         
-DGEAC                          0.0076          195.92          0.0000         
-PP/PLA                         0.0152          180.48          0.0002         
-UP                             0.0212          180.13          0.0004         
-PHBV                           0.0046          180.00          0.0000         
-PU                             0.0046          127.83          0.0000         
-PA6/PP                         0.0076          110.81          0.0000         
-PI                             0.0046          87.54           0.0000         
-rPET                           0.0091          81.63           0.0001         
-PS                             0.0061          73.30           0.0000         
-PSF                            0.0046          67.00           0.0000         
-NBR/PU                         0.0046          57.91           0.0000         
-PVC                            0.0030          54.32           0.0000         
-PE                             0.0015          48.15           0.0000         
-PA66                           0.0015          39.83           0.0000         
-EPON 828                       0.0061          37.80           0.0000         
-PLA/PP                         0.0015          30.00           0.0000         
-PPH1/PP                        0.0015          26.52           0.0000         
-Vinyl Ester                    0.0046          20.92           0.0000         
-PA7                            0.0015          18.57           0.0000         
-PPH3/PP                        0.0015          17.62           0.0000         
-PPH3                           0.0015          14.92           0.0000         
-PPH1                           0.0015          14.08           0.0000         
-PPH4/PP                        0.0015          13.19           0.0000         
-PA8                            0.0015          11.43           0.0000         
-PPH2/PP                        0.0015          5.91            0.0000         
-PPH4                           0.0015          4.50            0.0000         
-PPH2                           0.0015          3.08            0.0000         
-Bis-GMA/TTEGDMA                0.0076          1.67            0.0000         
+PA6                            0.2517          7080.89         0.0634         
+Epoxy                          0.2534          4737.84         0.0639         
+PA12                           0.0638          1767.86         0.0041         
+PVA                            0.0134          1466.67         0.0002         
+PP                             0.0671          1153.42         0.0044         
+DGEBA                          0.0822          902.28          0.0068         
+PVP                            0.0050          612.82          0.0000         
+PMMA                           0.0235          487.35          0.0005         
+PA                             0.0101          364.20          0.0001         
+PP/PC                          0.0117          268.07          0.0001         
+PLLA                           0.0134          197.56          0.0002         
+PBT                            0.0067          196.10          0.0000         
+DGEAC                          0.0084          195.92          0.0001         
+PP/PLA                         0.0168          180.48          0.0003         
+PHBV                           0.0050          180.00          0.0000         
+UP                             0.0235          154.11          0.0005         
+PU                             0.0050          127.83          0.0000         
+PLA                            0.0168          123.21          0.0003         
+BIOPA11                        0.0034          114.51          0.0000         
+PI                             0.0050          87.54           0.0000         
+PSF                            0.0050          67.00           0.0000         
+PA6/PP                         0.0050          64.81           0.0000         
+PA66                           0.0017          39.83           0.0000         
+rPET                           0.0050          37.96           0.0000         
+EPON 828                       0.0067          37.80           0.0000         
+Bis-GMA/TTEGDMA                0.0084          32.14           0.0001         
+PPH1/PP                        0.0017          26.52           0.0000         
+Vinyl Ester                    0.0050          20.92           0.0000         
+PA7                            0.0017          18.57           0.0000         
+PPH3/PP                        0.0017          17.62           0.0000         
+PPH3                           0.0017          14.92           0.0000         
+PPH1                           0.0017          14.08           0.0000         
+PPH4/PP                        0.0017          13.19           0.0000         
+PA8                            0.0017          11.43           0.0000         
+PPH2/PP                        0.0017          5.91            0.0000         
+PPH4                           0.0017          4.50            0.0000         
+PPH2                           0.0017          3.08            0.0000         
 
 Cluster C4 Summary:
-- Total polymer types: 42
-- Highest weighted degree: PA6 (8105.75)
-- Average weighted degree: 544.80
+- Total polymer types: 37
+- Highest weighted degree: PA6 (7080.89)
+- Average weighted degree: 562.94
 
 Interpretation for C4:
 - More consistent but lower improvement values
@@ -165,15 +160,15 @@ C2:
   → Unmodified systems show 49.4% higher improvement
 
 C3:
-  Modified systems: 63 nodes
+  Modified systems: 51 nodes
   Unmodified systems: 6 nodes
-  Avg improvement (modified): 55.4%
+  Avg improvement (modified): 50.3%
   Avg improvement (unmodified): 40.4%
-  → Modified systems show 15.1% higher improvement
+  → Modified systems show 9.9% higher improvement
 
 C4:
-  Modified systems: 548 nodes
-  Unmodified systems: 70 nodes
-  Avg improvement (modified): 34.5%
-  Avg improvement (unmodified): 46.8%
-  → Unmodified systems show 12.2% higher improvement
+  Modified systems: 498 nodes
+  Unmodified systems: 62 nodes
+  Avg improvement (modified): 34.6%
+  Avg improvement (unmodified): 47.3%
+  → Unmodified systems show 12.7% higher improvement
